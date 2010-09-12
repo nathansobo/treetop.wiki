@@ -15,6 +15,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)
 * "maths_parser":http://github.com/railsmaniac/maths-parser/tree/master
 * "mathematica_parser":http://github.com/farleyknight/mathematica_parser
+* "piggly":http://github.com/kputnam/piggly
 * "recurring_events_parser":http://github.com/foeken/recurring_events_parser/tree/master
 * "redcloth-treetop":http://github.com/jgarber/redcloth-treetop/tree/master
 * "simplesem":http://github.com/robolson/simplesem/tree/master
