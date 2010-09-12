@@ -1,0 +1,10 @@
+C.f. "this thread on the mailing list":http://groups.google.com/group/treetop-dev/browse_thread/thread/fc6e5c8daea01ee8, this is an attempt to compile a list of various open source treetop grammars out there. Feel free to add any grammars you know of to the list.
+
+* "apacheconf-parser":http://github.com/vleis/apacheconf-parser/tree/master
+* "css_parser":http://github.com/smtlaissezfaire/css_parser/tree/master
+* "maths_parser":http://github.com/railsmaniac/maths-parser/tree/master
+* "recurring_events_parser":http://github.com/foeken/recurring_events_parser/tree/master
+* "redcloth-treetop":http://github.com/jgarber/redcloth-treetop/tree/master
+* "simplesem":http://github.com/robolson/simplesem/tree/master
+* "scheme_parser":http://github.com/dongbin/scheme_parser/tree/master
+* "treetop-dcf":http://github.com/Chrononaut/treetop-dcf/tree/master
