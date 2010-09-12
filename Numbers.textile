@@ -7,10 +7,11 @@ bc.. grammar Number
 
   rule float
     (
-      sign? digits '.' digits /           # 43.21, -21.76
-      sign? digits [eE] sign? digits /    # 5e7, 2e-4
-      sign? digits '.' /                  # 25., -6234.
-      sign? '.' digits                    # .05, +.321
+      # Scientific notation (eg 5e7, 2.2E-4)
+      [+-]? ([0-9]* '.')? [0-9]+ [eE] [+-]? [0-9]+
+      /
+      # Standard float (eg -43.21, .05)
+      [+-]? [0-9]* '.' [0-9]+
     ) {
       def eval
         text_value.to_f
@@ -19,34 +20,26 @@ bc.. grammar Number
   end
 
   rule integer
-    # Binary
-    sign? '0' [bB] [01]+ {                # 0b101, -0b0010
+    # Binary (eg 0b101, -0B0010)
+    [+-]? '0' [bB] [01]+ {
       def eval
         text_value.to_i(2)
       end
     }
     /
-    # Hex
-    sign? '0' [xX] [0-9a-fA-F]+ {         # 0xfff, +0xa30
+    # Hex (eg 0xfff, +0XA30)
+    [+-]? '0' [xX] [0-9a-fA-F]+ {
       def eval
         text_value.to_i(16)
       end
     }
     /
-    # Decimal
-    sign? digits {                        # 27, -421
+    # Decimal (eg 27, -421)
+    [+-]? [0-9]+ {
       def eval
         text_value.to_i
       end
     }
-  end
-
-  rule digits
-    [0-9]+
-  end
-
-  rule sign
-    '+' / '-'
   end
 end
 
