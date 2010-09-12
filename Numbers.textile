@@ -1,14 +1,16 @@
-bc.. grammar Numbers
+p. The following grammar parses various representations of integers and floating point numbers.
+
+bc.. grammar Number
   rule number
     float / integer
   end
 
   rule float
     (
-      ('+' / '-')? plain_digits '.' plain_digits /
-      ('+' / '-')? plain_digits ('E' / 'e') plain_digits /
-      ('+' / '-')? plain_digits '.' /
-      ('+' / '-')? '.' plain_digits
+      sign? digits '.' digits /           # 43.21, -21.76
+      sign? digits [eE] sign? digits /    # 5e7, 2e-4
+      sign? digits '.' /                  # 25., -6234.
+      sign? '.' digits                    # .05, +.321
     ) {
       def eval
         text_value.to_f
@@ -17,16 +19,39 @@ bc.. grammar Numbers
   end
 
   rule integer
-    ('+' / '-')? plain_digits {
+    # Binary
+    sign? '0' [bB] [01]+ {                # 0b101, -0b0010
+      def eval
+        text_value.to_i(2)
+      end
+    }
+    /
+    # Hex
+    sign? '0' [xX] [0-9a-fA-F]+ {         # 0xfff, +0xa30
+      def eval
+        text_value.to_i(16)
+      end
+    }
+    /
+    # Decimal
+    sign? digits {                        # 27, -421
       def eval
         text_value.to_i
       end
     }
   end
 
-  rule plain_digits
+  rule digits
     [0-9]+
+  end
+
+  rule sign
+    '+' / '-'
   end
 end
 
-p. This grammar should parse both integers and floating point numbers.
+p. Sample results:
+
+bc. NumberParser.new.parse("43e4").eval       #=> 430000.0
+NumberParser.new.parse("-0b10010").eval   #=> -18
+NumberParser.new.parse("-.05").eval       #=> -0.05
