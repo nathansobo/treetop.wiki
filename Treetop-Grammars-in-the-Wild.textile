@@ -7,6 +7,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "brat":http://github.com/presidentbeef/brat/tree/master
 * "css_parser":http://github.com/smtlaissezfaire/css_parser/tree/master
 * "cucumber":http://github.com/aslakhellesoy/cucumber/tree/master (lib/cucumber/parser)
+* "falluto":http://github.com/ehames/falluto
 * "guillotine (which contains a SQL parser)":http://github.com/smtlaissezfaire/guillotine/tree/master
 * "hopcroft - a regex parser":http://github.com/smtlaissezfaire/hopcroft/tree/master
 * "mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)
