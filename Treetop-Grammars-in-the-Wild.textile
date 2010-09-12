@@ -2,6 +2,7 @@ C.f. "this thread on the mailing list":http://groups.google.com/group/treetop-de
 
 In addition, there is  a number of Treetop grammars published at "snippets.dzone.com":http://snippets.dzone.com/tag/Treetop, so check there also!
 
+* "activefacts / cql":http://github.com/cjheath/activefacts/tree/master
 * "apacheconf-parser":http://github.com/vleis/apacheconf-parser/tree/master
 * "css_parser":http://github.com/smtlaissezfaire/css_parser/tree/master
 * "guillotine (which contains a SQL parser)":http://github.com/smtlaissezfaire/guillotine/tree/master
