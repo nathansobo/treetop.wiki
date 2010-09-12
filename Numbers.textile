@@ -1,5 +1,5 @@
 <pre>
-grammer Numbers
+grammar Numbers
 
   rule number
     (float / integer)
