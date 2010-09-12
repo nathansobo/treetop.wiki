@@ -12,6 +12,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "falluto":http://github.com/ehames/falluto
 * "guillotine (which contains a SQL parser)":http://github.com/smtlaissezfaire/guillotine/tree/master
 * "hopcroft - a regex parser":http://github.com/smtlaissezfaire/hopcroft/tree/master
+* "logic - truth table and MC/DC cases from boolean statement":http://github.com/bryan-ash/logic/tree/master
 * "mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)
 * "maths_parser":http://github.com/railsmaniac/maths-parser/tree/master
 * "mathematica_parser":http://github.com/farleyknight/mathematica_parser
