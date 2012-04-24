@@ -22,5 +22,6 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "redcloth-treetop":http://github.com/jgarber/redcloth-treetop/tree/master
 * "simplesem":http://github.com/robolson/simplesem/tree/master
 * "scheme_parser":http://github.com/dongbin/scheme_parser/tree/master
+* "soroban":https://github.com/agworld/soroban (lib/parser)
 * "treetop-dcf":http://github.com/bmaland/treetop-dcf/tree/master
 * "vimmish":http://github.com/dira/vimmish/tree/master
