@@ -19,6 +19,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)
 * "mathematica_parser":http://github.com/farleyknight/mathematica_parser
 * "piggly":http://github.com/kputnam/piggly
+* "PASC":https://github.com/douglascamata/PASC : A simple (or not) compiler to something like an C and Pascal hybrid, using Ruby and LLVM,
 * "recurring_events_parser":http://github.com/foeken/recurring_events_parser/tree/master
 * "redcloth-treetop":http://github.com/jgarber/redcloth-treetop/tree/master
 * "simplesem":http://github.com/robolson/simplesem/tree/master
