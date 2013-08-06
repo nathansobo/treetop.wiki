@@ -16,7 +16,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "koi-reference-parser - reference parser implementation for Koi":http://github.com/aarongough/koi-reference-parser
 * "logic - truth table and MC/DC cases from boolean statement":http://github.com/bryan-ash/logic/tree/master
 * "logic - unquantified propositional logic with unicode symbols":http://trylogic.heroku.com
-* "mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)
+* -"mail - RFC2822 et al":http://github.com/mikel/mail/tree/master (lib/mail/parsers)-
 * "mathematica_parser":http://github.com/farleyknight/mathematica_parser
 * "piggly":http://github.com/kputnam/piggly
 * "PASC":https://github.com/douglascamata/PASC : A simple (or not) compiler to something like an C and Pascal hybrid, using Ruby and LLVM,
