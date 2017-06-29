@@ -10,6 +10,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "chess notation (SAN)":http://github.com/chicagogrooves/chess_on_rails/blob/sexy_status_updating/lib/san.treetop
 * "css_parser":http://github.com/smtlaissezfaire/css_parser/tree/master
 * "cucumber":http://github.com/aslakhellesoy/cucumber/tree/master (lib/cucumber/parser)
+* "eqn":https://github.com/schneidmaster/eqn
 * "falluto":http://github.com/ehames/falluto
 * "guillotine (which contains a SQL parser)":http://github.com/smtlaissezfaire/guillotine/tree/master
 * "hopcroft - a regex parser":http://github.com/smtlaissezfaire/hopcroft/tree/master
