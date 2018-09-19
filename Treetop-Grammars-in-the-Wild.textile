@@ -12,6 +12,7 @@ In addition, there is  a number of Treetop grammars published at "snippets.dzone
 * "cucumber":http://github.com/aslakhellesoy/cucumber/tree/master (lib/cucumber/parser)
 * "eqn":https://github.com/schneidmaster/eqn
 * "falluto":http://github.com/ehames/falluto
+* "food_ingredient_parser":http://github.com/q-m/food-ingredient-parser-ruby
 * "guillotine (which contains a SQL parser)":http://github.com/smtlaissezfaire/guillotine/tree/master
 * "hopcroft - a regex parser":http://github.com/smtlaissezfaire/hopcroft/tree/master
 * "koi-reference-parser - reference parser implementation for Koi":http://github.com/aarongough/koi-reference-parser
